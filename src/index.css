@@ -658,7 +658,7 @@ p {
 .hero__scroll {
   position: absolute;
   left: 50%;
-  bottom: 92px;
+  bottom: 32px;
   width: 26px;
   height: 42px;
   margin-left: -13px;
@@ -687,39 +687,6 @@ p {
   100% {
     opacity: 0;
     transform: translateY(16px);
-  }
-}
-
-.marquee {
-  position: absolute;
-  inset: auto 0 0;
-  padding-block: 18px;
-  background: var(--red);
-  color: #fff;
-  overflow: hidden;
-  white-space: nowrap;
-}
-.marquee__track {
-  display: inline-flex;
-  animation: marquee 32s linear infinite;
-}
-.marquee span {
-  display: inline-flex;
-  align-items: center;
-  gap: 28px;
-  padding-right: 28px;
-  font-family: var(--serif);
-  font-size: 20px;
-}
-.marquee em {
-  font-family: var(--script);
-  font-style: normal;
-  font-size: 26px;
-  color: var(--maroon-deep);
-}
-@keyframes marquee {
-  to {
-    transform: translateX(-50%);
   }
 }
 
@@ -1494,8 +1461,5 @@ p {
   }
   .hero__media {
     transform: none !important;
-  }
-  .marquee__track {
-    animation: none;
   }
 }
