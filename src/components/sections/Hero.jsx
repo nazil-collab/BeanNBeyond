@@ -6,7 +6,6 @@ import { siteInfo } from '../../data/navigation'
 import { mapsUrl } from '../../utils/helpers'
 
 const lines = ['Fresh flavours', 'Cool sips', 'Warm ambience']
-const marquee = ['Coffee', 'Burgers', 'Sandwiches', 'Shakes', 'Mojitos', 'Late nights', 'Good company']
 
 export default function Hero() {
   const scrollY = useScroll()
@@ -44,16 +43,6 @@ export default function Hero() {
 
       <div className="hero__scroll" aria-hidden="true">
         <span />
-      </div>
-
-      <div className="marquee" aria-hidden="true">
-        <div className="marquee__track">
-          {[...marquee, ...marquee].map((item, i) => (
-            <span key={i}>
-              {item} <em>n</em>
-            </span>
-          ))}
-        </div>
       </div>
     </section>
   )
